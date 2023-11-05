@@ -88,7 +88,7 @@ And like i said, dont just rely on them entirely otherwise your youtube app will
 
 Vanced microg: [[https://www.mediafire.com/file/ggoe457c3th4i4s/microg.apk/file][Download]]
 
-Revanced manager: [[https://github.com/ReVanced/revanced-manager/releases][Download]]
+Revanced manager: [[https://www.mediafire.com/file/hintqa1ytxsbtyc/revanced-manager-v1.15.1.apk/file][Download]]
 
 As for the Youtube APK, you can look up the suggested version and find it on apkmirror
 
