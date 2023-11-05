@@ -86,7 +86,7 @@ And like i said, dont just rely on them entirely otherwise your youtube app will
 
 *Links:*
 
-Vanced microg: [[https://github.com/TeamVanced/VancedMicroG/releases/tag/v0.2.24.220220-220220001][Download]]
+Vanced microg: [[https://www.mediafire.com/file/ggoe457c3th4i4s/microg.apk/file][Download]]
 
 Revanced manager: [[https://github.com/ReVanced/revanced-manager/releases][Download]]
 
